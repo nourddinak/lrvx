@@ -16742,6 +16742,16 @@
         },
         {
           "kind": "method",
+          "name": "readAhead",
+          "parent": "BinaryLogIterator"
+        },
+        {
+          "kind": "method",
+          "name": "seekFile",
+          "parent": "BinaryLogIterator"
+        },
+        {
+          "kind": "method",
           "name": "seekToBlockOffset",
           "parent": "BinaryLogIterator"
         },
